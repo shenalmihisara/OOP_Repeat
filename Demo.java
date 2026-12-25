@@ -1277,24 +1277,52 @@ class Demo{
 
 // methode overloading
 
-class Calculator{
-	int add(int a, int b){
-		return a+b;
+//==exaple 1==
+
+// class Calculator{
+// 	int add(int a, int b){
+// 		return a+b;
+// 	}
+// 	int add(int a, int b, int c){
+// 		return a+b+c;
+// 	}
+// 	double add(double a, double b){
+// 		return a+b;
+// 	}
+// }
+// public class Demo {
+// 	public static void main(String[] args) {
+		
+// 		Calculator calculator = new Calculator();
+
+// 		System.out.println(calculator.add(10, 20));
+// 		System.out.println(calculator.add(10, 20, 30));
+// 		System.out.println(calculator.add(10.5, 20.5));
+// 	}
+// }
+
+// ==exaple 2==
+
+class Student{
+	void Display(int id){
+		System.out.println("Student Id : " + id);
 	}
-	int add(int a, int b, int c){
-		return a+b+c;
+
+	void Display(String name){
+		System.out.println("Student Name : " + name);
 	}
-	double add(double a, double b){
-		return a+b;
+
+	void Display(int id, String name){
+		System.out.println("Student Id : " + id);
+		System.out.println("Student Name : " + name);
 	}
 }
 public class Demo {
 	public static void main(String[] args) {
+		Student student = new Student();
 		
-		Calculator calculator = new Calculator();
-
-		System.out.println(calculator.add(10, 20));
-		System.out.println(calculator.add(10, 20, 30));
-		System.out.println(calculator.add(10.5, 20.5));
+		student.Display(101);
+		student.Display("Shenal");
+		student.Display(102, "Mihisara");
 	}
 }
