@@ -1303,26 +1303,57 @@ class Demo{
 
 // ==exaple 2==
 
-class Student{
-	void Display(int id){
-		System.out.println("Student Id : " + id);
-	}
+// class Student{
+// 	void Display(int id){
+// 		System.out.println("Student Id : " + id);
+// 	}
 
-	void Display(String name){
-		System.out.println("Student Name : " + name);
-	}
+// 	void Display(String name){
+// 		System.out.println("Student Name : " + name);
+// 	}
 
-	void Display(int id, String name){
-		System.out.println("Student Id : " + id);
-		System.out.println("Student Name : " + name);
-	}
-}
-public class Demo {
-	public static void main(String[] args) {
-		Student student = new Student();
+// 	void Display(int id, String name){
+// 		System.out.println("Student Id : " + id);
+// 		System.out.println("Student Name : " + name);
+// 	}
+// }
+// public class Demo {
+// 	public static void main(String[] args) {
+// 		Student student = new Student();
 		
-		student.Display(101);
-		student.Display("Shenal");
-		student.Display(102, "Mihisara");
-	}
+// 		student.Display(101);
+// 		student.Display("Shenal");
+// 		student.Display(102, "Mihisara");
+// 	}
+// }
+
+
+
+
+// ---------------run-time Polymorphism---------------------------
+
+
+class Animal {
+
+    void sound() {
+        System.out.println("Animal makes a sound");
+    }
+}
+
+class Dog extends Animal {
+
+    @Override
+    void sound() {
+        System.out.println("Dog barks");
+    }
+}
+
+public class Main {
+
+    public static void main(String[] args) {
+
+        Animal animal = new Dog();
+
+        animal.sound();
+    }
 }
