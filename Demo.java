@@ -1235,37 +1235,66 @@ class Demo{
 // }
 
 
-class Animal{
-	void sound(){
-		System.out.println("Animals make Sound");
-	}
+// class Animal{
+// 	void sound(){
+// 		System.out.println("Animals make Sound");
+// 	}
 
-	void bark(){
-		System.out.println("barking");
+// 	void bark(){
+// 		System.out.println("barking");
+// 	}
+// }
+
+// class Dog extends Animal{
+// 	@Override 
+// 	void sound(){
+// 		System.out.println("Dog is make sound");
+// 	}
+// }
+
+// public class Demo {
+// 	public static void main(String[] args) {
+// 		Animal animal = new Dog();
+
+// 		animal.sound();
+
+// 		if (animal instanceof Dog) {
+// 			Dog dog1 = (Dog) animal;
+			
+// 			dog1.bark();
+// 		} else {
+// 			System.out.println("not found");
+// 		}
+
+// 	}
+	
+// }
+
+
+
+
+// ---------------Compile-time Polymorphism---------------------------
+
+// methode overloading
+
+class Calculator{
+	int add(int a, int b){
+		return a+b;
+	}
+	int add(int a, int b, int c){
+		return a+b+c;
+	}
+	double add(double a, double b){
+		return a+b;
 	}
 }
-
-class Dog extends Animal{
-	@Override 
-	void sound(){
-		System.out.println("Dog is make sound");
-	}
-}
-
 public class Demo {
 	public static void main(String[] args) {
-		Animal animal = new Dog();
+		
+		Calculator calculator = new Calculator();
 
-		animal.sound();
-
-		if (animal instanceof Dog) {
-			Dog dog1 = (Dog) animal;
-			
-			dog1.bark();
-		} else {
-			System.out.println("not found");
-		}
-
+		System.out.println(calculator.add(10, 20));
+		System.out.println(calculator.add(10, 20, 30));
+		System.out.println(calculator.add(10.5, 20.5));
 	}
-	
 }
