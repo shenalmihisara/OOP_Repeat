@@ -1201,35 +1201,71 @@ class Demo{
 // }
 
 
-class Animal {
-    void eat() {
-        System.out.println("Animal eating");
-    }
+// class Animal {
+//     void eat() {
+//         System.out.println("Animal eating");
+//     }
 
-    void sleep() {
-        System.out.println("Animal sleeping");
-    }
+//     void sleep() {
+//         System.out.println("Animal sleeping");
+//     }
+// }
+
+// class Dog extends Animal {
+//     @Override
+//     void eat() {
+//         System.out.println("Dog eating");
+//     }
+
+//     void bark() {
+//         System.out.println("Dog barking");
+//     }
+// }
+
+// class Demo {
+//     public static void main(String[] args) {
+
+//         Animal animal = new Dog();
+
+//         animal.eat();
+//         animal.sleep();
+
+//         // animal.bark();
+//     }
+// }
+
+
+class Animal{
+	void sound(){
+		System.out.println("Animals make Sound");
+	}
+
+	void bark(){
+		System.out.println("barking");
+	}
 }
 
-class Dog extends Animal {
-    @Override
-    void eat() {
-        System.out.println("Dog eating");
-    }
-
-    void bark() {
-        System.out.println("Dog barking");
-    }
+class Dog extends Animal{
+	@Override 
+	void sound(){
+		System.out.println("Dog is make sound");
+	}
 }
 
-class Demo {
-    public static void main(String[] args) {
+public class Demo {
+	public static void main(String[] args) {
+		Animal animal = new Dog();
 
-        Animal animal = new Dog();
+		animal.sound();
 
-        animal.eat();
-        animal.sleep();
+		if (animal instanceof Dog) {
+			Dog dog1 = (Dog) animal;
+			
+			dog1.bark();
+		} else {
+			System.out.println("not found");
+		}
 
-        // animal.bark();
-    }
+	}
+	
 }
