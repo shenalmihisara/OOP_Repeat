@@ -1333,18 +1333,50 @@ class Demo{
 // ---------------run-time Polymorphism---------------------------
 
 
-class Animal {
+// class Animal {
 
-    void sound() {
-        System.out.println("Animal makes a sound");
+//     void sound() {
+//         System.out.println("Animal makes a sound");
+//     }
+// }
+
+// class Dog extends Animal {
+
+//     @Override
+//     void sound() {
+//         System.out.println("Dog barks");
+//     }
+// }
+
+// public class Main {
+
+//     public static void main(String[] args) {
+
+//         Animal animal = new Dog();
+
+//         animal.sound();
+//     }
+// }
+
+
+class Vehicle {
+
+    void start() {
+        System.out.println("Vehicle is starting");
     }
 }
-
-class Dog extends Animal {
+class Car extends Vehicle {
 
     @Override
-    void sound() {
-        System.out.println("Dog barks");
+    void start() {
+        System.out.println("Car is starting");
+    }
+}
+class Bike extends Vehicle {
+
+    @Override
+    void start() {
+        System.out.println("Bike is starting");
     }
 }
 
@@ -1352,8 +1384,12 @@ public class Main {
 
     public static void main(String[] args) {
 
-        Animal animal = new Dog();
+        Vehicle v1 = new Car();
+        Vehicle v2 = new Bike();
+        Vehicle v3 = new Vehicle();
 
-        animal.sound();
+        v1.start();
+        v2.start();
+        v3.start();
     }
 }
